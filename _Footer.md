@@ -1,1 +1,1 @@
-[Hardware Manual]
+[Hardware] [Software] [Home]

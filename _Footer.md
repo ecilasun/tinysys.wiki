@@ -1,1 +1,1 @@
-[Hardware] [Software] [Home]
+tinysys wiki
